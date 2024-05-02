@@ -1,0 +1,51 @@
+# Análisis de Arquitectura de Software y Post Mortem del Proyecto de Juego en Pygame usando Python
+
+---
+
+## Resumen
+
+El proyecto de desarrollo de un juego en Pygame se llevó a cabo siguiendo un proceso iterativo basado en el repositorio de GitHub, donde se trabajó en la rama "develop" y se crearon ramas individuales para cada tarea específica. Durante la primera semana, se completaron tareas como la implementación de la pausa en el juego y el movimiento del fondo de las estrellas.
+
+**Evolución del Proceso por Semana:**
+- **Semana 1**: Se realizó el setup del proyecto y se avanzó en la implementación de:
+  - Pausa en el juego  
+  - Movimiento del fondo de las estrellas.
+
+
+## Análisis Arquitectónico
+
+El análisis arquitectónico del juego se centró en la adopción del patrón Entity-Component-System (ECS) para impulsar el diseño orientado a datos. Esto se refleja en la estructura del proyecto, donde se encuentra un paquete ECS que contiene componentes y sistemas. Cada sistema se implementa en un archivo independiente, lo que favorece el principio de responsabilidad única y simplifica el mantenimiento del código.
+
+Además, se creó un paquete de componentes que contiene archivos individuales para cada componente de ECS, junto con un subpaquete de etiquetas que ayuda a identificar entidades específicas.
+
+Para las escenas del juego, se optó por utilizar la programación orientada a objetos y heredar de una clase `Scene`. Aunque este enfoque puede distanciarse ligeramente del diseño orientado a datos, se consideró que proporciona una mayor organización y comprensión del funcionamiento de las escenas.
+
+**Diagrama de Componentes:**
+
+**Diagrama UML de Clases para Escenas:**
+
+
+## Patrones Usados
+
+Se emplearon varios patrones de diseño en el proyecto:
+
+- **Entity-Component-System (ECS):** Se utilizó este patrón para organizar los componentes y sistemas del juego, lo que permitió una mayor flexibilidad y modularidad en el desarrollo.
+
+- **Service Locator:** Se implementó este patrón para gestionar la carga de recursos como fuentes, imágenes y sonidos de manera eficiente, centralizando su acceso y facilitando su reutilización.
+
+- **Input Command:** Este patrón se empleó para manejar las interacciones del jugador, desacoplando la lógica del juego de la interfaz física utilizada (en este caso, el teclado).
+
+## Reflexión
+
+**¿Qué salió bien?**
+- Se logró una gran coordinación entre el equipo y una excelente segregación de tareas, lo que permitió un progreso eficiente en el desarrollo del proyecto.
+  
+**¿Qué salió mal?**
+- TODO
+
+**¿Qué se puede cambiar en el futuro?**
+- TODO 
+
+---
+
+Este documento proporciona un análisis detallado de la arquitectura de software y un post mortem del proyecto de juego en Pygame. La implementación de patrones de diseño y la reflexión sobre el proceso de desarrollo ofrecen información valiosa para futuros proyectos.
