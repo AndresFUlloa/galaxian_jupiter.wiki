@@ -37,6 +37,8 @@
 ### Estimación: Planning poker
 
 # Pantallas Video Juego: 
+![pantalla_juego_inicio](https://github.com/AndresFUlloa/galaxian_jupiter/assets/111446386/6d47f4a3-1fec-4114-846c-09318501d49a)
+
 ![pantalla_juego_1](https://github.com/AndresFUlloa/galaxian_jupiter/assets/111446386/086c7dc4-ed7e-40f7-9313-28df48d0fb5b)
 ![pantalla_juego_2](https://github.com/AndresFUlloa/galaxian_jupiter/assets/111446386/6c96fb9d-30cf-4a1a-97d1-ba5ff6870d70)
 ![pantalla_juego_3](https://github.com/AndresFUlloa/galaxian_jupiter/assets/111446386/afd7cc4b-dabf-4ad3-a35c-a968926864ff)
