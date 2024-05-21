@@ -40,7 +40,6 @@
 5. Readme
 ### Que salio bien y que salio mal?
 1. En términos generales creo que logramos un game feeling aceptable; sin embargo, personalmente me di cuenta de que es algo complicado de lograr debido a tantas variables a tener en cuenta y como llegar a esa experiencia gratificando en conjunto con las mecánicas del juego, sonidos y desafíos que brinde es una tarea difícil 
-2.
 ### Resumen de lo aprendido:
 1. El desacoplamiento que puede brindar ECS es muy interesante y útil como patrón de arquitectura de software
 2. La composición que se ve altamente favorecida por ECS me resulto en un código mucho más limpio y fácil de estructurar
