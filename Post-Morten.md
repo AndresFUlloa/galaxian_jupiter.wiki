@@ -41,10 +41,10 @@ Se emplearon varios patrones de diseño en el proyecto:
 ## Reflexión
 
 **¿Qué salió bien?**
-- Se logró una gran coordinación entre el equipo y una excelente segregación de tareas, lo que permitió un progreso eficiente en el desarrollo del proyecto.
+- Se logró una gran coordinación entre el equipo y una excelente segregación de tareas, lo que permitió un progreso eficiente en el desarrollo del proyecto.  dividimos las entregas en ramas independientes que se iban agregando a develop despues de una revisión de cada miembro del equipo.
   
 **¿Qué salió mal?**
-- Tuvimos problemas con la alineación de las balas del player, ya que se movian con el jugador, finalmente lo arreglamos, tambien fue un reto modificar los estados del juego para crear un componente y sistema que los gestionara
+- Tuvimos problemas con la alineación de las balas del player, ya que se movian con el jugador, finalmente lo arreglamos, tambien fue un reto modificar los estados del juego para crear un componente y sistema que los gestionara.  También tuvimos problemas con el rebote de los enemigos y el stop motion, finalmente Integramos los 2 sistemas en uno.
 
 **¿Qué se puede cambiar en el futuro?**
 - si bien tuvimos reuniones de alineacion, en algunas oportunidades dejamos vacios en la forma como debiamos resolver ciertas cosas, como fue el caso del PAUSE, ya que finalmente lo incluimos en un componente de estados, esto lo debimos planear desde el inicio, la arquitectura fue cambiando durante el desarrollo del juego. 
