@@ -39,12 +39,12 @@
 4. Documento de descripción de arquitectura y post-mortem grupal.
 5. Readme
 ### Que salio bien y que salio mal?
-1. 
+1. En términos generales creo que logramos un game feeling aceptable; sin embargo, personalmente me di cuenta de que es algo complicado de lograr debido a tantas variables a tener en cuenta y como llegar a esa experiencia gratificando en conjunto con las mecánicas del juego, sonidos y desafíos que brinde es una tarea difícil 
 2.
 ### Resumen de lo aprendido:
-1. 
-2.
-3.
+1. El desacoplamiento que puede brindar ECS es muy interesante y útil como patrón de arquitectura de software
+2. La composición que se ve altamente favorecida por ECS me resulto en un código mucho más limpio y fácil de estructurar
+3. El diseño orientado a datos me permitió dar punto un punto diferente a los problemas y sobre todo el paradigma que implica desarrollar un juego me permitió desarrollar nuevas capacidades de abstracción y entendimiento de los problemas
 
 
 # Postmortem Jorge Pardo
