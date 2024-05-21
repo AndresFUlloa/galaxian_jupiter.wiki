@@ -22,8 +22,8 @@ Para las escenas del juego, se optó por utilizar la programación orientada a o
 
 **Diagrama de Componentes:**
 
-![Component Diagram](https://raw.githubusercontent.com/AndresFUlloa/galaxian_jupiter/develop/files/component_diagram_1.png
-![Component Diagram](https://raw.githubusercontent.com/AndresFUlloa/galaxian_jupiter/develop/files/component_diagram_2.png))
+![Component Diagram](https://raw.githubusercontent.com/AndresFUlloa/galaxian_jupiter/develop/files/component_diagram_1.png)
+![Component Diagram](https://raw.githubusercontent.com/AndresFUlloa/galaxian_jupiter/develop/files/component_diagram_2.png)
 
 
 **Diagrama UML de Clases para Escenas:**
