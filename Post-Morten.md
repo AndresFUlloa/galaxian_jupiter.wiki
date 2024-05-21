@@ -44,10 +44,10 @@ Se emplearon varios patrones de diseño en el proyecto:
 - Se logró una gran coordinación entre el equipo y una excelente segregación de tareas, lo que permitió un progreso eficiente en el desarrollo del proyecto.
   
 **¿Qué salió mal?**
-- TODO
+- Tuvimos problemas con la alineación de las balas del player, ya que se movian con el jugador, finalmente lo arreglamos, tambien fue un reto modificar los estados del juego para crear un componente y sistema que los gestionara
 
 **¿Qué se puede cambiar en el futuro?**
-- TODO 
+- si bien tuvimos reuniones de alineacion, en algunas oportunidades dejamos vacios en la forma como debiamos resolver ciertas cosas, como fue el caso del PAUSE, ya que finalmente lo incluimos en un componente de estados, esto lo debimos planear desde el inicio, la arquitectura fue cambiando durante el desarrollo del juego. 
 
 ---
 
