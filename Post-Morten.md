@@ -49,7 +49,7 @@ Se emplearon varios patrones de diseño en el proyecto:
 - Tuvimos problemas con la alineación de las balas del player, ya que se movian con el jugador, finalmente lo arreglamos, tambien fue un reto modificar los estados del juego para crear un componente y sistema que los gestionara.  También tuvimos problemas con el rebote de los enemigos y el stop motion, finalmente Integramos los 2 sistemas en uno.
 
 **¿Qué se puede cambiar en el futuro?**
-- si bien tuvimos reuniones de alineación, en algunas oportunidades dejamos vacios en la forma como debiamos resolver ciertas cosas, como fue el caso del PAUSE, ya que finalmente lo incluimos en un componente de estados, esto lo debimos planear desde el inicio, la arquitectura fue cambiando durante el desarrollo del juego. 
+- si bien tuvimos reuniones de alineación, en algunas oportunidades dejamos vacios en la forma como debiamos resolver ciertas cosas, como fue el caso del PAUSE, ya que finalmente lo incluimos en un componente de estados, esto lo debimos planear desde el inicio, la arquitectura fue cambiando durante el desarrollo del juego. Adicionalmente, nos hubiera gustado ajustar las balas de los enemigos para que fueran mas rapidas en la medida que se avanzan en los niveles, volviendo el juego mas retador.
 
 ---
 
