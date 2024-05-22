@@ -69,10 +69,17 @@ Implementar hitboxes más precisos en lugar de usar un cuadrado simplificado, pa
 1. Disparo de balas por parte de los enemigos ocasionalmente en su movimiento básico.
 2. Colisión de balas enemigas con el jugador y balas del jugador con los enemigos.
 3. Sonidos implementados y animación de imágenes
-4. Escena Menu
-### Que salio bien y que salio mal?
-1. de acuerdo a las actividades desarrolladas considero que lo que se asigno , o se planteo, salió de la forma deseada 
+4. Escena Menú
+### Que salió bien?
+1. Organización de Tareas y responsabilidades ,ya que desde el principio hubo un ambiente de colaboración y de organización
+2. con respecto a las actividades desarrolladas  , en la escena del menú el movimiento del es similar al original y el usuario puede cancelar el mismo para comenzar a jugar.
+3. aunque se tuvieron algunos problemas con la animación de las explosiones por parte de las colisiones de las balas del enemigo con el player se logro ajustar la posición de la visualización de la explosión
+4.direccion de las balas del enemigo hacia el player , ya que estas no solo se mueven de forma lineal , sino que tienen en cuenta la posición del player para brindar un mejor desafío al mismo. 
+### Ajustes
+1. a termino personal hay mucho que mejorar , teniendo en cuenta que es un juego clásico , por ejemplo mas trayectorias para los enemigos , dependiendo el nivel del jugador así mismo el juego reaccione , que hayan jefes inesperados , y posibilidad también de "Powers ups" para el jugador.
+2. inclusión de una historia con escenas variadas. por ejemplo con diálogos o animaciones simples.
 ### Resumen de lo aprendido:
-1. Conocer y aplicar el nuevo paradigma de ECS
-2. Como funciona el sistema básico de un videojuego y aprender la filosofía y que implica.
+1. Conocer y aplicar el nuevo paradigma de ECS ya que personalmente es una nueva forma de pensar y diseñar sistemas , saliéndonos de la acostumbrada POO
+2. Como funciona el sistema básico de un videojuego, aprender la filosofía y que implica la creación de un video juego ya que mas allá del aspecto técnico es una experiencia que debe entretener a sus jugadores.
 3. Ser flexibles respecto a la implementación de patrones y paradigmas ya que como aprendimos antes, ECS es un paradigma poderoso , pero que no es necesario forzar el patrón para la construcción de todos los componentes , como por ejemplo en el caso de las escenas se pueden implementar de una manera mas fácil y practica con el paradigma POO.
+4. como se pueden adaptar algunos patrones que ya se ven presentes en POO también para ECS , como el de comandos y estados.
