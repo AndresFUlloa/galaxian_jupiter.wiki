@@ -22,13 +22,31 @@
 3. Movimiento de player con las flechas izq y der
 4. Escenas juego
 5. Creación y movimiento de los enemigos durante el juego
-### Que salio bien y que salio mal?
-1. 
-2.
+### Que salio bien?
+1. Las funcionalidades clave, como el movimiento del jugador y de los enemigos, se implementaron de acuerdo al cronograma.
+2. El sistema de stop motion, donde los enemigos se detenían por ciertos periodos de tiempo, fue desarrollado con éxito, añadiendo una capa adicional de estrategia al juego.
+3. La implementación de sistemas de estados para gestionar animaciones y transiciones del juego fue efectiva y mejoró la organización y el flujo del juego.
+4. A pesar de los desafíos técnicos, la jugabilidad se sintió fluida, lo que fue una grata sorpresa y reflejó un buen rendimiento general del juego.
+### Que salió mal?
+1. Los enemigos se quedaban bloqueados debido a conflictos entre el sistema de stop motion y el sistema de rebote.
+2. Se encontraron problemas con los comandos cuando había cambios de estado y el jugador mantenía presionadas las teclas de movimiento, lo que causaba inconsistencias en el control del personaje.
+### Soluciones implementadas
+1. Unificación de Sistemas de Movimiento:
+Para resolver los problemas de bloqueo de los enemigos, se unificaron el sistema de stop motion y el sistema de rebote, permitiendo un movimiento más coordinado.
+2. Nuevo Sistema de Control de Movimiento y Comandos:
+Se implementó un sistema separado para controlar el movimiento y otro para gestionar los comandos, mejorando la consistencia y la respuesta del control del jugador.
 ### Resumen de lo aprendido:
-1. 
-2.
-3.
+1. Valor del Patrón ECS:
+El patrón ECS es extremadamente útil para mejorar el rendimiento y la organización del código en juegos.
+2.Importancia de la Sensación del Juego:
+Crear la sensación deseada del juego es un desafío complejo que requiere atención a muchos detalles pequeños.
+3. Utilidad de los Sistemas de Estados:
+Los sistemas de estados son valiosos para gestionar diferentes fases y animaciones del juego, y deberían ser considerados desde el inicio del proyecto.
+### Oportunidades de mejora
+1. Mayor Uso de Sistemas de Estados:
+En futuros proyectos, aprovechar más los sistemas de estados desde el principio para una mejor gestión del flujo del juego.
+2. Mejora en el Hitbox:
+Implementar hitboxes más precisos en lugar de usar un cuadrado simplificado, para una mejor experiencia del usuario y precisión en las colisiones.
 
 
 # Postmortem Jesus Diaz
