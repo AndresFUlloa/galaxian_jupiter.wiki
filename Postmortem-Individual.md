@@ -71,9 +71,8 @@ Implementar hitboxes más precisos en lugar de usar un cuadrado simplificado, pa
 3. Sonidos implementados y animación de imágenes
 4. Escena Menu
 ### Que salio bien y que salio mal?
-1. 
-2.
+1. de acuerdo a las actividades desarrolladas considero que lo que se asigno , o se planteo, salió de la forma deseada 
 ### Resumen de lo aprendido:
-1. 
-2.
-3.
+1. Conocer y aplicar el nuevo paradigma de ECS
+2. Como funciona el sistema básico de un videojuego y aprender la filosofía y que implica.
+3. Ser flexibles respecto a la implementación de patrones y paradigmas ya que como aprendimos antes, ECS es un paradigma poderoso , pero que no es necesario forzar el patrón para la construcción de todos los componentes , como por ejemplo en el caso de las escenas se pueden implementar de una manera mas fácil y practica con el paradigma POO.
